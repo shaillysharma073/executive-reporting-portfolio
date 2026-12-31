@@ -12,6 +12,7 @@ Traffic is ahead of target; conversion is behind. **Decision needed:** move one 
 | Average order value | $60 | $59 | Amber | Test a bundle | Marketing |
 
 ```mermaid
+%%{init: {'themeVariables': {'xyChart': {'plotColorPalette': '#14906f'}}}}%%
 xychart-beta
   title "Illustrative conversion rate (%)"
   x-axis [W1, W2, W3, W4]

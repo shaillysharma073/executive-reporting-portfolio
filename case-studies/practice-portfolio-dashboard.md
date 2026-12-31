@@ -15,6 +15,7 @@ Source file: [portfolio-26-weeks.csv](../data/portfolio-26-weeks.csv) (130 rows)
 
 ## Weekly revenue, all clients
 ```mermaid
+%%{init: {'themeVariables': {'xyChart': {'plotColorPalette': '#14906f'}}}}%%
 xychart-beta
   title "Invented weekly revenue (USD)"
   x-axis "Week" 1 --> 26
