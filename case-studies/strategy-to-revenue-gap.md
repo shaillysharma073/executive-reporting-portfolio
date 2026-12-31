@@ -15,14 +15,7 @@ flowchart LR
   H --> W[Weekly review] --> A[Corrective actions with owners] --> H
 ```
 
-## Trade-off
-> 🟡 **Draft for Shailly to confirm:** suggested wording, not yet confirmed.
-
-Central reporting gives one view, but needs upkeep and agreed definitions.
-
 ## Outcome
-> 🟡 **Draft for Shailly to confirm:** suggested wording, not yet confirmed.
 
-Bottlenecks could be seen and acted on. No single number is claimed for this change.
+Performance, risks, dependencies and priorities are tracked in one place and reviewed weekly.
 
-Client dashboards and data are confidential and are not shown.
