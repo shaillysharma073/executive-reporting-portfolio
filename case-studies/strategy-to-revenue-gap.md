@@ -16,9 +16,13 @@ flowchart LR
 ```
 
 ## Trade-off
+> 🟡 **Draft for Shailly to confirm:** suggested wording, not yet confirmed.
+
 Central reporting gives one view, but needs upkeep and agreed definitions.
 
 ## Outcome
+> 🟡 **Draft for Shailly to confirm:** suggested wording, not yet confirmed.
+
 Bottlenecks could be seen and acted on. No single number is claimed for this change.
 
 Client dashboards and data are confidential and are not shown.
