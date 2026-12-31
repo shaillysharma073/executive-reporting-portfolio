@@ -1,0 +1,131 @@
+week,client,sessions,orders,revenue_usd,marketing_spend_usd,on_time_pct,data_type
+1,Client A (retail),5939,99,5247,990,99,invented
+2,Client A (retail),5828,106,7208,1483,84,invented
+3,Client A (retail),6211,102,5508,1355,83,invented
+4,Client A (retail),6651,110,6490,1659,83,invented
+5,Client A (retail),6519,114,6726,1248,86,invented
+6,Client A (retail),6347,106,5830,1448,99,invented
+7,Client A (retail),6923,116,6728,1511,99,invented
+8,Client A (retail),6919,126,7308,1750,99,invented
+9,Client A (retail),6740,116,7656,1710,89,invented
+10,Client A (retail),7184,134,7906,1500,91,invented
+11,Client A (retail),7014,135,8910,1911,84,invented
+12,Client A (retail),6701,118,7316,1450,97,invented
+13,Client A (retail),7091,139,7506,2039,92,invented
+14,Client A (retail),7097,123,8241,2056,96,invented
+15,Client A (retail),6906,114,6840,1620,84,invented
+16,Client A (retail),6982,130,8580,1837,94,invented
+17,Client A (retail),7938,138,9108,2027,85,invented
+18,Client A (retail),7613,129,7869,1538,89,invented
+19,Client A (retail),7599,148,9916,1880,96,invented
+20,Client A (retail),7692,132,7392,2057,99,invented
+21,Client A (retail),7645,135,8505,2227,94,invented
+22,Client A (retail),8491,142,8094,1603,89,invented
+23,Client A (retail),7518,144,8208,1736,82,invented
+24,Client A (retail),7755,140,8680,2555,98,invented
+25,Client A (retail),8770,162,8586,2015,99,invented
+26,Client A (retail),8214,144,7920,1883,94,invented
+1,Client B (SaaS),7145,124,7192,1674,85,invented
+2,Client B (SaaS),7552,130,6760,1676,99,invented
+3,Client B (SaaS),7400,136,7072,1332,88,invented
+4,Client B (SaaS),8076,142,8520,2510,93,invented
+5,Client B (SaaS),8033,140,9380,2806,96,invented
+6,Client B (SaaS),8152,149,8344,1604,92,invented
+7,Client B (SaaS),8566,162,9234,2234,88,invented
+8,Client B (SaaS),8930,170,9520,2501,82,invented
+9,Client B (SaaS),8820,160,8640,2277,90,invented
+10,Client B (SaaS),8647,177,11151,3040,99,invented
+11,Client B (SaaS),8788,167,9853,2498,88,invented
+12,Client B (SaaS),9229,186,10974,2238,97,invented
+13,Client B (SaaS),8781,151,7852,2157,97,invented
+14,Client B (SaaS),8769,173,10899,2546,93,invented
+15,Client B (SaaS),9772,180,10620,2041,97,invented
+16,Client B (SaaS),8905,159,8268,1963,93,invented
+17,Client B (SaaS),9807,170,9350,2703,88,invented
+18,Client B (SaaS),9495,168,10416,1983,94,invented
+19,Client B (SaaS),9587,191,10314,2753,87,invented
+20,Client B (SaaS),10423,179,11814,3269,86,invented
+21,Client B (SaaS),10016,193,12931,3347,93,invented
+22,Client B (SaaS),9494,182,9464,1719,85,invented
+23,Client B (SaaS),10125,209,13585,4053,88,invented
+24,Client B (SaaS),10665,190,11400,2343,98,invented
+25,Client B (SaaS),9937,192,11520,2826,86,invented
+26,Client B (SaaS),9784,194,12804,3322,98,invented
+1,Client C (wellness),9033,195,13260,2594,86,invented
+2,Client C (wellness),9300,168,11088,3029,82,invented
+3,Client C (wellness),9768,181,10136,2400,85,invented
+4,Client C (wellness),9615,185,12580,3065,97,invented
+5,Client C (wellness),10060,185,9805,2057,90,invented
+6,Client C (wellness),9181,168,11088,2743,84,invented
+7,Client C (wellness),9865,201,13668,3454,88,invented
+8,Client C (wellness),10351,205,13735,3309,89,invented
+9,Client C (wellness),10499,225,13500,3924,88,invented
+10,Client C (wellness),10842,201,11055,2510,92,invented
+11,Client C (wellness),9857,186,10044,2064,91,invented
+12,Client C (wellness),11042,238,13328,3901,93,invented
+13,Client C (wellness),10217,219,14454,2982,85,invented
+14,Client C (wellness),10734,214,12626,2517,95,invented
+15,Client C (wellness),11787,231,15015,3055,92,invented
+16,Client C (wellness),10522,204,12648,3117,96,invented
+17,Client C (wellness),11616,226,15368,3916,98,invented
+18,Client C (wellness),12167,224,13216,3919,85,invented
+19,Client C (wellness),10891,207,11799,2506,86,invented
+20,Client C (wellness),12223,261,15660,3581,99,invented
+21,Client C (wellness),12529,254,15748,3003,83,invented
+22,Client C (wellness),12472,233,12582,2670,82,invented
+23,Client C (wellness),12332,261,14094,3565,89,invented
+24,Client C (wellness),11497,246,16236,2944,99,invented
+25,Client C (wellness),12232,264,14784,2737,89,invented
+26,Client C (wellness),13277,290,17400,3237,88,invented
+1,Client D (auto parts),11302,243,16524,4480,91,invented
+2,Client D (auto parts),10732,233,13980,3098,82,invented
+3,Client D (auto parts),11732,223,11596,3107,99,invented
+4,Client D (auto parts),11874,250,14750,4309,85,invented
+5,Client D (auto parts),11537,249,16683,4095,94,invented
+6,Client D (auto parts),12198,246,14268,4250,92,invented
+7,Client D (auto parts),11112,251,14056,3212,93,invented
+8,Client D (auto parts),12553,281,14612,2754,90,invented
+9,Client D (auto parts),11801,225,14400,4096,91,invented
+10,Client D (auto parts),12241,266,14098,3314,87,invented
+11,Client D (auto parts),11836,223,14049,4150,99,invented
+12,Client D (auto parts),12083,230,14030,2892,87,invented
+13,Client D (auto parts),11671,239,16013,3418,88,invented
+14,Client D (auto parts),12257,271,14634,3098,84,invented
+15,Client D (auto parts),12221,261,16704,3051,91,invented
+16,Client D (auto parts),13256,255,17340,4896,86,invented
+17,Client D (auto parts),13468,295,18880,5130,97,invented
+18,Client D (auto parts),12680,278,15568,2884,98,invented
+19,Client D (auto parts),13733,301,20468,4026,98,invented
+20,Client D (auto parts),14133,300,15600,4355,89,invented
+21,Client D (auto parts),13005,248,15624,4611,94,invented
+22,Client D (auto parts),14621,310,16120,4112,89,invented
+23,Client D (auto parts),14101,266,14364,3875,98,invented
+24,Client D (auto parts),15075,290,19720,3705,97,invented
+25,Client D (auto parts),13936,267,16020,3334,88,invented
+26,Client D (auto parts),14044,303,19998,4784,94,invented
+1,Client E (services),11458,272,16592,4513,88,invented
+2,Client E (services),11628,237,14220,3671,91,invented
+3,Client E (services),12752,259,17353,3249,90,invented
+4,Client E (services),13561,274,15892,4149,91,invented
+5,Client E (services),13277,279,18414,4344,85,invented
+6,Client E (services),13983,310,18910,5623,97,invented
+7,Client E (services),12364,269,18292,5417,96,invented
+8,Client E (services),14369,308,17864,3375,84,invented
+9,Client E (services),12936,285,17955,3517,98,invented
+10,Client E (services),13374,271,17073,3547,97,invented
+11,Client E (services),13772,282,18894,4946,94,invented
+12,Client E (services),13767,281,17703,3985,85,invented
+13,Client E (services),15023,297,18414,5168,85,invented
+14,Client E (services),15414,318,16536,4765,91,invented
+15,Client E (services),14192,285,18240,5469,84,invented
+16,Client E (services),14589,316,18960,5356,90,invented
+17,Client E (services),14220,333,20313,5204,86,invented
+18,Client E (services),14705,308,20944,4563,93,invented
+19,Client E (services),16035,347,18044,5006,94,invented
+20,Client E (services),16502,395,22910,6102,83,invented
+21,Client E (services),16737,361,20216,5202,91,invented
+22,Client E (services),15927,379,21224,4255,95,invented
+23,Client E (services),15786,333,19980,4570,89,invented
+24,Client E (services),15864,353,22592,4391,87,invented
+25,Client E (services),15518,341,22847,5621,96,invented
+26,Client E (services),17628,426,28116,6502,99,invented
